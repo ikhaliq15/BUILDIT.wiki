@@ -1,1 +1,1 @@
-Welcome to the BUILDIT wiki!
+<center><h1>Welcome to BUILDIT</h1></center>
