@@ -4,5 +4,5 @@
 
 <ul>
 <li><p>SAY -  Print out a string, an integer, or a variable</p>
-     <br> Example: SAY "Hello World"</li>
+     Example: SAY "Hello World"</li>
 </ul>
